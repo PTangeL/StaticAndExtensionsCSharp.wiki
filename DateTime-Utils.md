@@ -1,0 +1,1 @@
+int DaysFromFirstDayOfWeek(DayOfWeek current, DayOfWeek firstDayOfWeek)
