@@ -1,0 +1,1 @@
+Exception ToException(this object obj)
