@@ -1,5 +1,6 @@
 IEnumerable<T> SetAllValues<T>(this IEnumerable<T> array, T value)
-IEnumerable<IEnumerable<T>> Combinations<T>(this IEnumerable<T> source, int select, bool repetition = false)
+IEnumerable<IEnumerable<T>> Combinations<T>(this IEnumerable<T> source, 
+   int select, bool repetition = false)
 IEnumerable<T> Shuffle<T>(this IEnumerable<T> list)
 void Add<T>(this IEnumerable<T> source, ref IEnumerable<T> target, params T[] item)
 void AddUnique<T>(this IEnumerable<T> source, ref IEnumerable<T> target, params T[] item)
