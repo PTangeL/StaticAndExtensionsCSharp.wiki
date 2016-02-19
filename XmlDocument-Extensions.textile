@@ -1,0 +1,2 @@
+XDocument ToXDocument(this XmlDocument xmlDocument)
+Stream ToMemoryStream(this XmlDocument doc)
