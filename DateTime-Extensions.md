@@ -1,5 +1,3 @@
-DateTime Extensions
-
 TimeSpan Elapsed(this DateTime datetime)
 int WeekOfYear(this DateTime datetime, CalendarWeekRule weekrule, DayOfWeek firstDayOfWeek)
 int WeekOfYear(this DateTime datetime, DayOfWeek firstDayOfWeek)
