@@ -1,0 +1,1 @@
+XmlDocument ToXmlDocument(this XDocument xDocument)
