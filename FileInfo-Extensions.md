@@ -1,0 +1,1 @@
+void MoveTo(this FileInfo fileInfo, string destFileName, bool renameWhenExists = false)
