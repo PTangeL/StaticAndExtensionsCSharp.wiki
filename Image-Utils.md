@@ -1,0 +1,1 @@
+bool ConvertTo(Image img, string saveToPath, ImageFormat format = default(ImageFormat))
